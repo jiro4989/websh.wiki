@@ -1,0 +1,5 @@
+====
+Logo
+====
+
+.. image:: https://github.com/jiro4989/websh/wiki/images/websh_logo.png
